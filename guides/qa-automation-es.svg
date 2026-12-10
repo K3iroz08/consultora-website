@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" width="420" height="434" viewBox="0 0 420 434" role="img" aria-labelledby="title desc">
+		<title id="title">Del riesgo a la regresión</title><desc id="desc">Riesgo y frecuencia. Elegir el recorrido que protege la entrega. Escenarios y datos. Acordar entradas y resultados esperados. Arquitectura. Separar reglas, acciones y datos de prueba. Ejecución y reportes. Guardar evidencia para explicar cada fallo. Mantenimiento. Revisar la suite cuando cambia el producto</desc>
+		<rect width="420" height="434" rx="14" fill="#f5f7fa"/>
+		<g font-family="Arial, sans-serif" fill="#1c2430"><text x="20" y="32" font-weight="700" font-size="19">Del riesgo a la regresión</text>
+		<path d="M32 99v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="82" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="82" font-size="17" font-weight="700">Riesgo y frecuencia</text>
+			<text x="58" y="103" font-size="14" fill="#4b5565">Elegir el recorrido que protege la entrega</text>
+<path d="M32 167v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="150" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="150" font-size="17" font-weight="700">Escenarios y datos</text>
+			<text x="58" y="171" font-size="14" fill="#4b5565">Acordar entradas y resultados esperados</text>
+<path d="M32 235v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="218" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="218" font-size="17" font-weight="700">Arquitectura</text>
+			<text x="58" y="239" font-size="14" fill="#4b5565">Separar reglas, acciones y datos de prueba</text>
+<path d="M32 303v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="286" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="286" font-size="17" font-weight="700">Ejecución y reportes</text>
+			<text x="58" y="307" font-size="14" fill="#4b5565">Guardar evidencia para explicar cada fallo</text>
+<circle cx="32" cy="354" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="354" font-size="17" font-weight="700">Mantenimiento</text>
+			<text x="58" y="375" font-size="14" fill="#4b5565">Revisar la suite cuando cambia el producto</text><text x="20" y="420" font-size="13" fill="#4b5565">Asterline Advisory</text></g></svg>

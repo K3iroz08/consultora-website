@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" width="420" height="434" viewBox="0 0 420 434" role="img" aria-labelledby="title desc">
+		<title id="title">Del fallo al plan de recuperación</title><desc id="desc">Repositorio y arquitectura. Revisar dependencias y límites de la muestra. Historial de ejecución. Contrastar fallos intermitentes y registros. Deuda y riesgo. Relacionar cada síntoma con una causa. Prioridad de hallazgos. Valorar impacto, alcance y esfuerzo. Plan de recuperación. Ordenar cambios y criterios de verificación</desc>
+		<rect width="420" height="434" rx="14" fill="#f5f7fa"/>
+		<g font-family="Arial, sans-serif" fill="#1c2430"><text x="20" y="32" font-weight="700" font-size="19">Del fallo al plan de recuperación</text>
+		<path d="M32 99v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="82" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="82" font-size="17" font-weight="700">Repositorio y arquitectura</text>
+			<text x="58" y="103" font-size="14" fill="#4b5565">Revisar dependencias y límites de la muestra</text>
+<path d="M32 167v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="150" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="150" font-size="17" font-weight="700">Historial de ejecución</text>
+			<text x="58" y="171" font-size="14" fill="#4b5565">Contrastar fallos intermitentes y registros</text>
+<path d="M32 235v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="218" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="218" font-size="17" font-weight="700">Deuda y riesgo</text>
+			<text x="58" y="239" font-size="14" fill="#4b5565">Relacionar cada síntoma con una causa</text>
+<path d="M32 303v31m-4 -5 4 5 4 -5" fill="none" stroke="#4b5565" stroke-width="2"/><circle cx="32" cy="286" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="286" font-size="17" font-weight="700">Prioridad de hallazgos</text>
+			<text x="58" y="307" font-size="14" fill="#4b5565">Valorar impacto, alcance y esfuerzo</text>
+<circle cx="32" cy="354" r="11" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="58" y="354" font-size="17" font-weight="700">Plan de recuperación</text>
+			<text x="58" y="375" font-size="14" fill="#4b5565">Ordenar cambios y criterios de verificación</text><text x="20" y="420" font-size="13" fill="#4b5565">Asterline Advisory</text></g></svg>
